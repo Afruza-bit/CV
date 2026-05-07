@@ -31,3 +31,4 @@ https
 https://github.com/Afruza-bit/apple-watch.git
 git remote add origin https://github.com/Afruza-bit/apple-watch.git
 mkdir test terminal
+git clone https://github.com/Afruza-bit/exercises-articles-afz-psevdoelement.git
